@@ -29,6 +29,9 @@ Architecture Workflow
 7. Use the S3 sync command to synchronise EFS files to an S3 bucket.
 8. Configure Linux crontab on one EC2 instance to execute the backup job automatically.
 
+##Architecture
+![AWS Architecture Diagram](aws-efs-architecture.png)
+
 Key Implementation Details
 
 Shared File Storage - Both EC2 instances mounted the same Regional EFS file system. Files created on one instance were accessible from the other instance.
