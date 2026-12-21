@@ -8,7 +8,8 @@ Two Amazon Linux 2023 EC2 instances were deployed in separate Availability Zones
 
 A scheduled backup job was configured on one EC2 instance using Linux crontab and the AWS S3 sync command.
 
-Architecture
+## Architecture
+![AWS Architecture Diagram](aws-efs-architecture.jpeg)
 
 - Amazon VPC – Custom networking environment.
 - Amazon EC2 – Two Amazon Linux 2023 instances in separate Availability Zones.
@@ -28,9 +29,6 @@ Architecture Workflow
 6. Configure the required permissions for S3 access.
 7. Use the S3 sync command to synchronise EFS files to an S3 bucket.
 8. Configure Linux crontab on one EC2 instance to execute the backup job automatically.
-
-##Architecture
-![AWS Architecture Diagram](aws-efs-architecture.jpeg)
 
 Key Implementation Details
 
