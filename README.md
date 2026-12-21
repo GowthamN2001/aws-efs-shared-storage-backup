@@ -30,7 +30,7 @@ Architecture Workflow
 8. Configure Linux crontab on one EC2 instance to execute the backup job automatically.
 
 ##Architecture
-![AWS Architecture Diagram](aws-efs-architecture.png)
+![AWS Architecture Diagram](aws-efs-architecture.jpeg)
 
 Key Implementation Details
 
